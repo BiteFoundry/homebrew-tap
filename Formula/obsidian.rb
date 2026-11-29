@@ -1,28 +1,28 @@
 class Obsidian < Formula
   desc "Obsidian-native terminal workspace, Braille knowledge graph & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/obsidian"
-  version "0.4.11"
+  version "0.4.12"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.4.11/bitefoundry-obsidian-0.4.11-aarch64-apple-darwin.tar.gz"
-      sha256 "4ded0de52d36cc8fbf2f7228ab11a78489b3aaa3e21ff0fe636b0a6d42915d1a"
+      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.4.12/bitefoundry-obsidian-0.4.12-aarch64-apple-darwin.tar.gz"
+      sha256 "4a48b943e266b22a1f849aefba58725fa3d9dac4191eaf2f4c3880aa4d258692"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.4.11/bitefoundry-obsidian-0.4.11-x86_64-apple-darwin.tar.gz"
-      sha256 "fa32da7b7538d55eb0c02f31ac1002dc2dd59f13595d88193ef517a5de5d93ff"
+      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.4.12/bitefoundry-obsidian-0.4.12-x86_64-apple-darwin.tar.gz"
+      sha256 "c9d23cc1f3903a54e02c83be5d5753620784fefb0aab896e8fd317700310caa1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.4.11/bitefoundry-obsidian-0.4.11-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "06d2b88c2672f8ae2cd0d1c0b228db36187eca80b7dbe91cad7886b18e52fc22"
+      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.4.12/bitefoundry-obsidian-0.4.12-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6adbaae4d81c6c50a7f9f8d977b230cdc19441d2e99ad0f479be4a5b63a94d48"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.4.11/bitefoundry-obsidian-0.4.11-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3383cd6fb817065c08d87ff6c6b57d43f5fbae015e4cb1039a8607c6bc96652c"
+      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.4.12/bitefoundry-obsidian-0.4.12-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ac93494a43ba43b08c0272a4fd3d90dc823420b3a9dad7b62db1bc893b2212c9"
     end
   end
 
