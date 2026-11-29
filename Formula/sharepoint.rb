@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.4.8"
+  version "0.4.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.8/sharepoint-0.4.8-aarch64-apple-darwin.tar.gz"
-      sha256 "412290697e4e39f8fa9c015871222095a1cecf2b258ca94bc52f88b91d2f2296"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.9/sharepoint-0.4.9-aarch64-apple-darwin.tar.gz"
+      sha256 "5370fde2451f03f403ddbe07fbf5c8a469dd498aa8438938a0f56d6e09790250"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.8/sharepoint-0.4.8-x86_64-apple-darwin.tar.gz"
-      sha256 "c75e3c72fc86f7a6a71c50c0efa50f370a77743fc6dff40b58da71762cd4696a"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.9/sharepoint-0.4.9-x86_64-apple-darwin.tar.gz"
+      sha256 "8f5bd4d945a17bd67749d6aeb933f813f8d4bb92fc43b4d2f6689f7449261ae7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.8/sharepoint-0.4.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8064b4c9cf498572829cabaa077ea2ccc73aa99237ae3bf74d4318415712cb22"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.9/sharepoint-0.4.9-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e0d12d3dda0d4ec89895ac2d49e7f977bb833832af19e789ba68086286fc62a8"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.8/sharepoint-0.4.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "653af77614db57c6e734bf992ec30998712dc9796a9ab51b58488c28f39a1673"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.9/sharepoint-0.4.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f7a88e0eea3836b7ea590c3f1282c614db3275cd21b0764754d71adc35cdeffe"
     end
   end
 
