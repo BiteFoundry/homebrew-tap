@@ -1,0 +1,160 @@
+#!/usr/bin/env node
+/**
+ * Syncs all 7 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
+ * Uses only public GitHub Release endpoints — zero cross-repo PATs needed!
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const FORMULA_DIR = path.resolve(__dirname, "..", "Formula");
+
+const APPS = [
+  {
+    id: "teams",
+    className: "Teams",
+    binPrefix: "teams",
+    desc: "Ultra-fast Microsoft Teams terminal client & AI agent toolkit (TUI, CLI, HTTP, 16 MCP tools)",
+    installBlock: `    bin.install "teams"`,
+    testBin: "teams",
+  },
+  {
+    id: "outlook",
+    className: "Outlook",
+    binPrefix: "outlook",
+    desc: "Microsoft Outlook terminal client & AI agent toolkit — Mail, Calendar, Tasks & Contacts (TUI, CLI, HTTP, 24 MCP tools)",
+    installBlock: `    bin.install "outlook"`,
+    testBin: "outlook",
+  },
+  {
+    id: "onenote",
+    className: "Onenote",
+    binPrefix: "onenote",
+    desc: "Microsoft OneNote terminal client & AI agent toolkit — WYSIWYG TUI, CLI, HTTP & 18 MCP tools",
+    installBlock: `    bin.install "onenote"`,
+    testBin: "onenote",
+  },
+  {
+    id: "sharepoint",
+    className: "Sharepoint",
+    binPrefix: "sharepoint",
+    desc: "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)",
+    installBlock: `    bin.install "sharepoint"\n    bin.install "bitefoundry-onedrive" if File.exist?("bitefoundry-onedrive")`,
+    testBin: "sharepoint",
+  },
+  {
+    id: "atlassian",
+    className: "Atlassian",
+    binPrefix: "atlassian",
+    desc: "Unified Atlassian Jira & Confluence terminal client & AI agent toolkit (TUI, CLI, HTTP, 37 MCP tools)",
+    installBlock: `    bin.install "atlassian"\n    bin.install_symlink "atlassian" => "confluence"\n    bin.install_symlink "atlassian" => "conf"`,
+    testBin: "atlassian",
+  },
+  {
+    id: "notion",
+    className: "Notion",
+    binPrefix: "notion",
+    desc: "Notion terminal client & AI agent toolkit — Pages, Block-Live WYSIWYG, Databases & 20 MCP tools",
+    installBlock: `    bin.install "notion"`,
+    testBin: "notion",
+  },
+  {
+    id: "obsidian",
+    className: "Obsidian",
+    binPrefix: "bitefoundry-obsidian",
+    desc: "Obsidian-native terminal workspace, Braille knowledge graph & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)",
+    installBlock: `    bin.install "bitefoundry-obsidian"`,
+    testBin: "bitefoundry-obsidian",
+  },
+];
+
+const headers = { "User-Agent": "BiteFoundry-Homebrew-Sync" };
+if (process.env.GITHUB_TOKEN) {
+  headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+}
+
+async function fetchLatestTag(appId) {
+  const res = await fetch(`https://api.github.com/repos/BiteFoundry/${appId}/releases/latest`, { headers });
+  if (!res.ok) throw new Error(`Failed latest release for ${appId}: HTTP ${res.status}`);
+  const data = await res.json();
+  return String(data.tag_name).replace(/^v/, "");
+}
+
+async function fetchSums(appId, ver) {
+  const url = `https://github.com/BiteFoundry/${appId}/releases/download/v${ver}/SHA256SUMS.txt`;
+  const res = await fetch(url, { headers });
+  if (!res.ok) throw new Error(`Failed SHA256SUMS for ${appId} v${ver}: HTTP ${res.status}`);
+  const text = await res.text();
+  const map = new Map();
+  for (const line of text.split(/\r?\n/)) {
+    const m = line.trim().match(/^([0-9a-fA-F]{64})\s+(.+)$/);
+    if (m) map.set(m[2].trim(), m[1].toLowerCase());
+  }
+  return map;
+}
+
+function renderFormula(app, ver, sums) {
+  const asset = (triple) => `${app.binPrefix}-${ver}-${triple}.tar.gz`;
+  const sha = (triple) => {
+    const v = sums.get(asset(triple));
+    if (!v) throw new Error(`Missing SHA256 for ${asset(triple)}`);
+    return v;
+  };
+  const base = `https://github.com/BiteFoundry/${app.id}/releases/download/v${ver}`;
+  return `class ${app.className} < Formula
+  desc "${app.desc}"
+  homepage "https://bitefoundry.dev/${app.id}"
+  version "${ver}"
+  license "MIT"
+
+  on_macos do
+    on_arm do
+      url "${base}/${asset("aarch64-apple-darwin")}"
+      sha256 "${sha("aarch64-apple-darwin")}"
+    end
+    on_intel do
+      url "${base}/${asset("x86_64-apple-darwin")}"
+      sha256 "${sha("x86_64-apple-darwin")}"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "${base}/${asset("aarch64-unknown-linux-gnu")}"
+      sha256 "${sha("aarch64-unknown-linux-gnu")}"
+    end
+    on_intel do
+      url "${base}/${asset("x86_64-unknown-linux-gnu")}"
+      sha256 "${sha("x86_64-unknown-linux-gnu")}"
+    end
+  end
+
+  def install
+${app.installBlock}
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/${app.testBin} --version")
+  end
+end
+`;
+}
+
+let updated = 0;
+for (const app of APPS) {
+  const ver = await fetchLatestTag(app.id);
+  const sums = await fetchSums(app.id, ver);
+  const content = renderFormula(app, ver, sums);
+  const target = path.join(FORMULA_DIR, `${app.id}.rb`);
+  const prev = fs.existsSync(target) ? fs.readFileSync(target, "utf8") : "";
+  if (prev !== content) {
+    fs.writeFileSync(target, content, "utf8");
+    console.log(`Updated Formula/${app.id}.rb -> v${ver}`);
+    updated++;
+  } else {
+    console.log(`Up-to-date: Formula/${app.id}.rb (v${ver})`);
+  }
+}
+console.log(`Sync complete (${updated} updated).`);
