@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.0/sharepoint-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1b6cd01d15a6999f1574f00d3842a029a959670d03999e98c8a71dee8e416f0c"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.1/sharepoint-0.5.1-aarch64-apple-darwin.tar.gz"
+      sha256 "d22be56b77faaf5e08dbbea8240a7ab29716aba1112bfc50734b8994a9240430"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.0/sharepoint-0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "995c42ecc44aebc6ab3c1035e3e9c4fd2bcf2369088e4932306ac452d560dfef"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.1/sharepoint-0.5.1-x86_64-apple-darwin.tar.gz"
+      sha256 "5a14751501791b8c18b161d2cb02daa984982ee4680ba1e62ee8af512a6bbcb0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.0/sharepoint-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "10d8ef29943d28cff49917240853d9a02b498b4e65870d09310f2bf8cc5a682a"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.1/sharepoint-0.5.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "31d60ed83e3cfbc20dfb680167cda5bdab24c58c240a10adda888986e2a7a5cc"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.0/sharepoint-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "24ca1d0ae614cf7c778d624ac5d4c9ed825d599f591d3a6ecdde6bcb9e917a19"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.1/sharepoint-0.5.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9886cbc3853fc8ccdb5a4ed467c58fb50ff9dbd9eda56da905c4bf53e52c58d4"
     end
   end
 
