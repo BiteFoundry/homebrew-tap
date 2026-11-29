@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.4.9"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.9/sharepoint-0.4.9-aarch64-apple-darwin.tar.gz"
-      sha256 "5370fde2451f03f403ddbe07fbf5c8a469dd498aa8438938a0f56d6e09790250"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.0/sharepoint-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1b6cd01d15a6999f1574f00d3842a029a959670d03999e98c8a71dee8e416f0c"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.9/sharepoint-0.4.9-x86_64-apple-darwin.tar.gz"
-      sha256 "8f5bd4d945a17bd67749d6aeb933f813f8d4bb92fc43b4d2f6689f7449261ae7"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.0/sharepoint-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "995c42ecc44aebc6ab3c1035e3e9c4fd2bcf2369088e4932306ac452d560dfef"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.9/sharepoint-0.4.9-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e0d12d3dda0d4ec89895ac2d49e7f977bb833832af19e789ba68086286fc62a8"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.0/sharepoint-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "10d8ef29943d28cff49917240853d9a02b498b4e65870d09310f2bf8cc5a682a"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.4.9/sharepoint-0.4.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f7a88e0eea3836b7ea590c3f1282c614db3275cd21b0764754d71adc35cdeffe"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.0/sharepoint-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "24ca1d0ae614cf7c778d624ac5d4c9ed825d599f591d3a6ecdde6bcb9e917a19"
     end
   end
 
