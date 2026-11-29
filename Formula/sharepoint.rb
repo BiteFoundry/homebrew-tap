@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.1/sharepoint-0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d22be56b77faaf5e08dbbea8240a7ab29716aba1112bfc50734b8994a9240430"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.2/sharepoint-0.5.2-aarch64-apple-darwin.tar.gz"
+      sha256 "1315ecd985250ea28841231df0e522f1b880b35d15bcf18f4cb437bee8f1d857"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.1/sharepoint-0.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "5a14751501791b8c18b161d2cb02daa984982ee4680ba1e62ee8af512a6bbcb0"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.2/sharepoint-0.5.2-x86_64-apple-darwin.tar.gz"
+      sha256 "8436b5be3cf9e9bccd0f551ef111d4f357b3529dafe8e815c5c1fb11207454b9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.1/sharepoint-0.5.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "31d60ed83e3cfbc20dfb680167cda5bdab24c58c240a10adda888986e2a7a5cc"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.2/sharepoint-0.5.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cc60c576a96da4fcfa96254453f1ffb8ed63f659a0e4a7f36c2422c0ce111db1"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.1/sharepoint-0.5.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9886cbc3853fc8ccdb5a4ed467c58fb50ff9dbd9eda56da905c4bf53e52c58d4"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.2/sharepoint-0.5.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3c6ed326621fa01e734a027983263b710f0569ecf3bd182b6e018cf6b9c922db"
     end
   end
 
