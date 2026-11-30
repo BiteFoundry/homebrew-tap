@@ -1,28 +1,28 @@
 class Teams < Formula
   desc "Ultra-fast Microsoft Teams terminal client & AI agent toolkit (TUI, CLI, HTTP, 16 MCP tools)"
   homepage "https://bitefoundry.dev/teams"
-  version "0.10.2"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/teams/releases/download/v0.10.2/teams-0.10.2-aarch64-apple-darwin.tar.gz"
-      sha256 "5a89f5e97d357a44e9fed2744542f07b7a7c0e190b8361a0e3d55d35c1f26f8f"
+      url "https://github.com/BiteFoundry/teams/releases/download/v0.11.0/teams-0.11.0-aarch64-apple-darwin.tar.gz"
+      sha256 "06132a24221fe81aacda1631b62d18a74124a31e82b10cad3c6e0b0b8ba5d9d5"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/teams/releases/download/v0.10.2/teams-0.10.2-x86_64-apple-darwin.tar.gz"
-      sha256 "edcff1cbd404f52ebc497e2e363889adec1e039d038ff9cc1aae85f1298eebf0"
+      url "https://github.com/BiteFoundry/teams/releases/download/v0.11.0/teams-0.11.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a5d4ff01a2bc55d770351bb7a98b998900cf670e3226e95302b923f50975d4e6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/teams/releases/download/v0.10.2/teams-0.10.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c22c69626d66ee659bb9f3bd5e0a2402f020760692395fff102afd209506365c"
+      url "https://github.com/BiteFoundry/teams/releases/download/v0.11.0/teams-0.11.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4b64b678d6cd3e905db483d993ccb05a06b674c56e1fe29ce1a9471c612ff8fc"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/teams/releases/download/v0.10.2/teams-0.10.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b71bff25636382b84fe68db69a5bc0897a5cf8b7edd7b5d36496c70e1e40873e"
+      url "https://github.com/BiteFoundry/teams/releases/download/v0.11.0/teams-0.11.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "28372bcb54acdd65e991c7fd547b3a0fde562c9bbdfcbe9b41d8dad6d999292e"
     end
   end
 
