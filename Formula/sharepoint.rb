@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.5.2"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.2/sharepoint-0.5.2-aarch64-apple-darwin.tar.gz"
-      sha256 "1315ecd985250ea28841231df0e522f1b880b35d15bcf18f4cb437bee8f1d857"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.0/sharepoint-0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "40288006db8b5d0d5d9b880919ab4dfb0ba112c449404592065f2294c688f7d5"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.2/sharepoint-0.5.2-x86_64-apple-darwin.tar.gz"
-      sha256 "8436b5be3cf9e9bccd0f551ef111d4f357b3529dafe8e815c5c1fb11207454b9"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.0/sharepoint-0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e9d4405fe551af736cabb3d22a939d061bb1a551f025014c0f74901d2ccf3536"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.2/sharepoint-0.5.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cc60c576a96da4fcfa96254453f1ffb8ed63f659a0e4a7f36c2422c0ce111db1"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.0/sharepoint-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8a92b23637a1bea08a28ddc29ddd8eb9e80800f92bc62b3f0ef6d0b4ae34498b"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.5.2/sharepoint-0.5.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3c6ed326621fa01e734a027983263b710f0569ecf3bd182b6e018cf6b9c922db"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.0/sharepoint-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d70cbaba5cfb6864bad60560e000e32f2c7a80bd8b4230a319d841a28486de89"
     end
   end
 
