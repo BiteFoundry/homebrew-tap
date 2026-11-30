@@ -1,28 +1,28 @@
 class Atlassian < Formula
   desc "Unified Atlassian Jira & Confluence terminal client & AI agent toolkit (TUI, CLI, HTTP, 37 MCP tools)"
   homepage "https://bitefoundry.dev/atlassian"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.0/atlassian-0.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "51bc44f73abbe102eeffc5737b552bb2d6f54abc9d899775da902489665484b1"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.1/atlassian-0.10.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a7758bec4d6f4cf156531e737a371abbb1f0b3faf8b10595622e5ff6c53151fd"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.0/atlassian-0.10.0-x86_64-apple-darwin.tar.gz"
-      sha256 "907b971347c422107cf8c596b4042826336d70a1f88388263766dacb266d16b7"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.1/atlassian-0.10.1-x86_64-apple-darwin.tar.gz"
+      sha256 "82ae556cbefc4acc5a72927bb0b1fa9ee018e5568e261c9a5eadd5b9ea7d7de8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.0/atlassian-0.10.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a2476fbc2698b1e28d1d40292fbb1cf902580b3824764c75d2b2aff74a07ad11"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.1/atlassian-0.10.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6630c9a59600f33c13c2d079775c955f0ef7cb4e8b076a933d51bb0d763c1cf8"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.0/atlassian-0.10.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0cf55a6051b73d0a389c83ad7bd87380d4f916b5aed0e32e630542e06ef71fc6"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.1/atlassian-0.10.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "10c963e4247b9a170624a0ece6731773df7e910f6c66447043f6a22fdd4feaa2"
     end
   end
 
