@@ -14,12 +14,13 @@ brew install bitefoundry/tap/atlassian
 brew install bitefoundry/tap/notion
 brew install bitefoundry/tap/obsidian
 brew install bitefoundry/tap/gdocs
+brew install bitefoundry/tap/linear
 ```
 
-Or install all 8 apps in one command:
+Or install all 9 apps in one command:
 
 ```bash
-brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/onenote bitefoundry/tap/sharepoint bitefoundry/tap/atlassian bitefoundry/tap/notion bitefoundry/tap/obsidian bitefoundry/tap/gdocs
+brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/onenote bitefoundry/tap/sharepoint bitefoundry/tap/atlassian bitefoundry/tap/notion bitefoundry/tap/obsidian bitefoundry/tap/gdocs bitefoundry/tap/linear
 ```
 
 ## Formulae
@@ -34,6 +35,7 @@ brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/oneno
 | `notion` | `notion` | `0.6.2` | https://bitefoundry.dev/notion |
 | `obsidian` | `bitefoundry-obsidian` | `0.6.2` | https://bitefoundry.dev/obsidian |
 | `gdocs` | `gdocs` | `0.2.2` | https://bitefoundry.dev/gdocs |
+| `linear` | `linear` | `0.1.0` | https://bitefoundry.dev/linear |
 
 ## Other Install Methods
 
