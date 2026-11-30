@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Syncs all 7 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
+ * Syncs all 8 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
  * Uses only public GitHub Release endpoints — zero cross-repo PATs needed!
  */
 
@@ -68,6 +68,16 @@ const APPS = [
     installBlock: `    bin.install "bitefoundry-obsidian"`,
     testBin: "bitefoundry-obsidian",
   },
+  {
+    id: "gdocs",
+    repo: "google",
+    className: "Gdocs",
+    binPrefix: "gdocs",
+    homepage: "https://bitefoundry.dev",
+    desc: "Fast Google Docs & Drive terminal client & AI agent toolkit (TUI, CLI, HTTP, 10 MCP tools)",
+    installBlock: `    bin.install "gdocs"`,
+    testBin: "gdocs",
+  },
 ];
 
 const headers = { "User-Agent": "BiteFoundry-Homebrew-Sync" };
@@ -75,17 +85,17 @@ if (process.env.GITHUB_TOKEN) {
   headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 }
 
-async function fetchLatestTag(appId) {
-  const res = await fetch(`https://api.github.com/repos/BiteFoundry/${appId}/releases/latest`, { headers });
-  if (!res.ok) throw new Error(`Failed latest release for ${appId}: HTTP ${res.status}`);
+async function fetchLatestTag(repo) {
+  const res = await fetch(`https://api.github.com/repos/BiteFoundry/${repo}/releases/latest`, { headers });
+  if (!res.ok) throw new Error(`Failed latest release for ${repo}: HTTP ${res.status}`);
   const data = await res.json();
   return String(data.tag_name).replace(/^v/, "");
 }
 
-async function fetchSums(appId, ver) {
-  const url = `https://github.com/BiteFoundry/${appId}/releases/download/v${ver}/SHA256SUMS.txt`;
+async function fetchSums(repo, ver) {
+  const url = `https://github.com/BiteFoundry/${repo}/releases/download/v${ver}/SHA256SUMS.txt`;
   const res = await fetch(url, { headers });
-  if (!res.ok) throw new Error(`Failed SHA256SUMS for ${appId} v${ver}: HTTP ${res.status}`);
+  if (!res.ok) throw new Error(`Failed SHA256SUMS for ${repo} v${ver}: HTTP ${res.status}`);
   const text = await res.text();
   const map = new Map();
   for (const line of text.split(/\r?\n/)) {
@@ -96,16 +106,18 @@ async function fetchSums(appId, ver) {
 }
 
 function renderFormula(app, ver, sums) {
+  const repo = app.repo ?? app.id;
+  const homepage = app.homepage ?? `https://bitefoundry.dev/${app.id}`;
   const asset = (triple) => `${app.binPrefix}-${ver}-${triple}.tar.gz`;
   const sha = (triple) => {
     const v = sums.get(asset(triple));
     if (!v) throw new Error(`Missing SHA256 for ${asset(triple)}`);
     return v;
   };
-  const base = `https://github.com/BiteFoundry/${app.id}/releases/download/v${ver}`;
+  const base = `https://github.com/BiteFoundry/${repo}/releases/download/v${ver}`;
   return `class ${app.className} < Formula
   desc "${app.desc}"
-  homepage "https://bitefoundry.dev/${app.id}"
+  homepage "${homepage}"
   version "${ver}"
   license "MIT"
 
@@ -144,11 +156,12 @@ end
 
 let updated = 0;
 for (const app of APPS) {
-  const ver = await fetchLatestTag(app.id);
-  const sums = await fetchSums(app.id, ver);
+  const repo = app.repo ?? app.id;
+  const ver = await fetchLatestTag(repo);
+  const sums = await fetchSums(repo, ver);
   const content = renderFormula(app, ver, sums);
   const target = path.join(FORMULA_DIR, `${app.id}.rb`);
-  const prev = fs.existsSync(target) ? fs.readFileSync(target, "utf8") : "";
+  const prev = fs.existsSync(target) ? fs.readFileSync(target, "utf8").replace(/\r\n/g, "\n") : "";
   if (prev !== content) {
     fs.writeFileSync(target, content, "utf8");
     console.log(`Updated Formula/${app.id}.rb -> v${ver}`);
