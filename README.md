@@ -33,7 +33,7 @@ brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/oneno
 | `atlassian` | `atlassian`, `confluence`, `conf` | `0.9.2` | https://bitefoundry.dev/atlassian |
 | `notion` | `notion` | `0.5.2` | https://bitefoundry.dev/notion |
 | `obsidian` | `bitefoundry-obsidian` | `0.5.2` | https://bitefoundry.dev/obsidian |
-| `gdocs` | `gdocs` | `0.1.6` | https://bitefoundry.dev |
+| `gdocs` | `gdocs` | `0.1.6` | https://bitefoundry.dev/gdocs |
 
 ## Other Install Methods
 

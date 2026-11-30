@@ -73,7 +73,6 @@ const APPS = [
     repo: "google",
     className: "Gdocs",
     binPrefix: "gdocs",
-    homepage: "https://bitefoundry.dev",
     desc: "Fast Google Docs & Drive terminal client & AI agent toolkit (TUI, CLI, HTTP, 10 MCP tools)",
     installBlock: `    bin.install "gdocs"`,
     testBin: "gdocs",

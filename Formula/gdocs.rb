@@ -1,6 +1,6 @@
 class Gdocs < Formula
   desc "Fast Google Docs & Drive terminal client & AI agent toolkit (TUI, CLI, HTTP, 10 MCP tools)"
-  homepage "https://bitefoundry.dev"
+  homepage "https://bitefoundry.dev/gdocs"
   version "0.1.6"
   license "MIT"
 
