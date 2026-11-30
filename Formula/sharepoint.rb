@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.6.1"
+  version "0.6.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.1/sharepoint-0.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "c25062b064bd2887db59c318d5e9d18d8dce1997a75f883cd3e43e8ff06a9316"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.2/sharepoint-0.6.2-aarch64-apple-darwin.tar.gz"
+      sha256 "ba9b168eefd162fe0120cc80c309325b0d4bff2dea15b9da8b4f3812c5b3607b"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.1/sharepoint-0.6.1-x86_64-apple-darwin.tar.gz"
-      sha256 "a9bf33377535ef502f4c811c610caf847f6e0acca4785d6e09727a8908d3bea3"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.2/sharepoint-0.6.2-x86_64-apple-darwin.tar.gz"
+      sha256 "18db196ee38887c5bc9337664fa5cbdc5bd37bf74528b2de147ec7f9a3b239cf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.1/sharepoint-0.6.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f287a62b593e88b96759ea4200c974d583f617e85fc689f82797511d740223b7"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.2/sharepoint-0.6.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9ae3d2acc7996a2a9899a623ed2671383ad9894a0ef5019706f2c8c5d24a5a01"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.1/sharepoint-0.6.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2487eb10ea3bd1c7e133555405090406aab06a5edcf4cf42f3c71eef4d0b000b"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.2/sharepoint-0.6.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9a42f4d92ba3ed3b94d454edab63fd259b230f172a6c34ba6e81b0030f14b565"
     end
   end
 

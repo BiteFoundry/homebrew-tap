@@ -26,14 +26,14 @@ brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/oneno
 
 | Formula | Binary(ies) | Latest | Homepage |
 | --- | --- | :---: | --- |
-| `teams` | `teams` | `0.11.1` | https://bitefoundry.dev/teams |
-| `outlook` | `outlook` | `0.5.1` | https://bitefoundry.dev/outlook |
-| `onenote` | `onenote` | `0.6.1` | https://bitefoundry.dev/onenote |
-| `sharepoint` | `sharepoint`, `bitefoundry-onedrive` | `0.6.1` | https://bitefoundry.dev/sharepoint |
-| `atlassian` | `atlassian`, `confluence`, `conf` | `0.10.1` | https://bitefoundry.dev/atlassian |
-| `notion` | `notion` | `0.6.1` | https://bitefoundry.dev/notion |
-| `obsidian` | `bitefoundry-obsidian` | `0.6.1` | https://bitefoundry.dev/obsidian |
-| `gdocs` | `gdocs` | `0.2.1` | https://bitefoundry.dev/gdocs |
+| `teams` | `teams` | `0.11.2` | https://bitefoundry.dev/teams |
+| `outlook` | `outlook` | `0.5.2` | https://bitefoundry.dev/outlook |
+| `onenote` | `onenote` | `0.6.2` | https://bitefoundry.dev/onenote |
+| `sharepoint` | `sharepoint`, `bitefoundry-onedrive` | `0.6.2` | https://bitefoundry.dev/sharepoint |
+| `atlassian` | `atlassian`, `confluence`, `conf` | `0.10.2` | https://bitefoundry.dev/atlassian |
+| `notion` | `notion` | `0.6.2` | https://bitefoundry.dev/notion |
+| `obsidian` | `bitefoundry-obsidian` | `0.6.2` | https://bitefoundry.dev/obsidian |
+| `gdocs` | `gdocs` | `0.2.2` | https://bitefoundry.dev/gdocs |
 
 ## Other Install Methods
 
