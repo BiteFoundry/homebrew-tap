@@ -1,28 +1,28 @@
 class Linear < Formula
   desc "Fast, local-first Linear terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/linear"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.0/linear-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ac49ea33fd9b3c1cdbf0e2bc56ebc2405286ecbdafcfe66006c11df42e2e729f"
+      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.1/linear-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "f97f82d7d1f1421fc63c5bf2e1e8a31d93ec763b4aaff562d68facddf094626f"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.0/linear-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d2a3332ff755620eda57354b161083f19d3368bbb0371587b9cdbd43eaeb8801"
+      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.1/linear-0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "1fa1532215fb52e223fdd9d132a0038e57cb6d176eaaccef740ecf859a25e43c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.0/linear-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9a7485b40d23f5600b1def138cf7ba66662d19c4cdf1597613701e2d21c82b94"
+      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.1/linear-0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c46c1ad6e0aa2039bcd7396eda6b1cb42e0e6a11afbb8574aa77ede10c19205f"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.0/linear-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a6d69bc5521d97de9ff42db47cdd802e73627ac107d0169497a6c4a5860a717b"
+      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.1/linear-0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dddf6ba1ff582fc8fc6b159809683036048aceb9599bdc9c3ed084e716774f34"
     end
   end
 

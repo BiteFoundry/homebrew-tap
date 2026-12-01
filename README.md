@@ -35,7 +35,7 @@ brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/oneno
 | `notion` | `notion` | `0.6.2` | https://bitefoundry.dev/notion |
 | `obsidian` | `bitefoundry-obsidian` | `0.6.2` | https://bitefoundry.dev/obsidian |
 | `gdocs` | `gdocs` | `0.2.2` | https://bitefoundry.dev/gdocs |
-| `linear` | `linear` | `0.1.0` | https://bitefoundry.dev/linear |
+| `linear` | `linear` | `0.1.1` | https://bitefoundry.dev/linear |
 
 ## Other Install Methods
 
