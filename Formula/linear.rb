@@ -1,28 +1,28 @@
 class Linear < Formula
-  desc "Fast, local-first Linear terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
+  desc "Fast, local-first Linear terminal client & AI agent toolkit (TUI, CLI, HTTP, 38 MCP tools)"
   homepage "https://bitefoundry.dev/linear"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.1/linear-0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "f97f82d7d1f1421fc63c5bf2e1e8a31d93ec763b4aaff562d68facddf094626f"
+      url "https://github.com/BiteFoundry/linear/releases/download/v0.2.0/linear-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "22c6538984e90e689e37ac06d26fe478215818673f26e6347e2af9f47d999f1c"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.1/linear-0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "1fa1532215fb52e223fdd9d132a0038e57cb6d176eaaccef740ecf859a25e43c"
+      url "https://github.com/BiteFoundry/linear/releases/download/v0.2.0/linear-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ba8f015eebbb6398d5a165a5be5870f0432f13f79bfbc40616aef47b397cf7c6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.1/linear-0.1.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c46c1ad6e0aa2039bcd7396eda6b1cb42e0e6a11afbb8574aa77ede10c19205f"
+      url "https://github.com/BiteFoundry/linear/releases/download/v0.2.0/linear-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e2c7d29e7679ad814b95f0e8d77fd8024ed9ec0469bad61ebe0dbd8a47214ae5"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/linear/releases/download/v0.1.1/linear-0.1.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dddf6ba1ff582fc8fc6b159809683036048aceb9599bdc9c3ed084e716774f34"
+      url "https://github.com/BiteFoundry/linear/releases/download/v0.2.0/linear-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "28160e7fdd942208f1d5e7eb04032d4397a3483cb326b4232302f240c1b4c0db"
     end
   end
 
