@@ -1,28 +1,28 @@
 class Atlassian < Formula
   desc "Unified Atlassian Jira & Confluence terminal client & AI agent toolkit (TUI, CLI, HTTP, 37 MCP tools)"
   homepage "https://bitefoundry.dev/atlassian"
-  version "0.10.3"
+  version "0.10.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.3/atlassian-0.10.3-aarch64-apple-darwin.tar.gz"
-      sha256 "0cf50ab1addec84889ac956c015f0dab949f06494d0758ab3db280a358d221ec"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.4/atlassian-0.10.4-aarch64-apple-darwin.tar.gz"
+      sha256 "764405893559f5ee2afe0c0412575ca6da3418a9f1661889e36e5fd436d7ff13"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.3/atlassian-0.10.3-x86_64-apple-darwin.tar.gz"
-      sha256 "c434fa8e4a9d488e20eae65b984acb47fd986d40cc631ccf24eb175fa5ff5217"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.4/atlassian-0.10.4-x86_64-apple-darwin.tar.gz"
+      sha256 "a15975334ffd5151b557e0cdbffb17453e6f5d7756130eacae4f88a65afedda5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.3/atlassian-0.10.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6ad450222415571d077d06796c558ebfa2900f7bd484cf8f26b03464c230abb1"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.4/atlassian-0.10.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e7879003373c0c011ec1d86bffc82aa6e4517fb253d4c6cf05d8697a731d8c10"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.3/atlassian-0.10.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "936dbca7c0a69a68b20b720a00a5395d1eea18fd6ae5005efd852a39613a564e"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.4/atlassian-0.10.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6c62fb7ec4eb33fc1b25acf41a1e4a02ec2d65ecd2185739ea6096716dbd61aa"
     end
   end
 

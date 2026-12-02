@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.6.3"
+  version "0.6.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.3/sharepoint-0.6.3-aarch64-apple-darwin.tar.gz"
-      sha256 "3abc44f167bf9da86882d965d35e857756b193f9385fec3f3fcce62760423b9c"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.4/sharepoint-0.6.4-aarch64-apple-darwin.tar.gz"
+      sha256 "6cbd21be5862674d695c804dcccc26fe490ae786eea2b8018bdcc8a719a5f5fc"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.3/sharepoint-0.6.3-x86_64-apple-darwin.tar.gz"
-      sha256 "1810747b1d943e43fe4f543de639954b1809ac5d323951209c8969c869685cb2"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.4/sharepoint-0.6.4-x86_64-apple-darwin.tar.gz"
+      sha256 "569f387a731c435eb8a853a256be7c5ef47976d8016a4fc19e99bb3be2b10126"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.3/sharepoint-0.6.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8d8d38190e137aa7586118e432e5e256685e423e0c668a2fcfde2dd60f6a77cd"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.4/sharepoint-0.6.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "67546f4f1955daed1dcfea2e5b8a288cdfc87f402caa5fb1db0c313c1510965a"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.3/sharepoint-0.6.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "50cddfb70026c2cdc7c25615d799a5e144f2b3ef2e3f5517e2308929148a087e"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.4/sharepoint-0.6.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0b78e26cec660afda7f5f470d8a511e5d5a28688d2f3844726ae951851866873"
     end
   end
 
