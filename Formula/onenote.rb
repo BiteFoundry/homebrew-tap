@@ -1,28 +1,28 @@
 class Onenote < Formula
   desc "Microsoft OneNote terminal client & AI agent toolkit — WYSIWYG TUI, CLI, HTTP & 18 MCP tools"
   homepage "https://bitefoundry.dev/onenote"
-  version "0.6.3"
+  version "0.6.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/onenote/releases/download/v0.6.3/onenote-0.6.3-aarch64-apple-darwin.tar.gz"
-      sha256 "2941cfd176157c48c6da55e5a2bf705322d64243da33624911c954ed93837dee"
+      url "https://github.com/BiteFoundry/onenote/releases/download/v0.6.4/onenote-0.6.4-aarch64-apple-darwin.tar.gz"
+      sha256 "869f50b653b4ab9c5a2ab27a3c8fc9287a1b0059ba20f2aac150e2f5b35667c9"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/onenote/releases/download/v0.6.3/onenote-0.6.3-x86_64-apple-darwin.tar.gz"
-      sha256 "35819d4aff9577d7288890a3ca7dffe4b72e8769e90ce32cacffed2a73a45208"
+      url "https://github.com/BiteFoundry/onenote/releases/download/v0.6.4/onenote-0.6.4-x86_64-apple-darwin.tar.gz"
+      sha256 "4c535f089ed7e5ab10c5715de4e165981ca5033f135a56e2a7b9fe0841380eb6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/onenote/releases/download/v0.6.3/onenote-0.6.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "38610d4b7c1225d3698e10a75a9adb71fb7f3fac9c0c49f82f47514f7f8a8373"
+      url "https://github.com/BiteFoundry/onenote/releases/download/v0.6.4/onenote-0.6.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "52fc7b0f0bfabe3a793bfffb18f4be20c17bff6a7e175975cb9aea2e46df92ab"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/onenote/releases/download/v0.6.3/onenote-0.6.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1829be4a66148ace73d268bce8053275cb14d2534fb6d8e9d9c4dda027d2493a"
+      url "https://github.com/BiteFoundry/onenote/releases/download/v0.6.4/onenote-0.6.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b393ad221c98ccef0a9e8f27eae50585edfb05ae8bd60268f07229c912fc0bcd"
     end
   end
 
