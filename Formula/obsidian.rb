@@ -1,28 +1,28 @@
 class Obsidian < Formula
   desc "Obsidian-native terminal workspace, Braille knowledge graph & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/obsidian"
-  version "0.6.2"
+  version "0.6.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.6.2/bitefoundry-obsidian-0.6.2-aarch64-apple-darwin.tar.gz"
-      sha256 "3bb1123adc9b19e43a35ded526d32faea5d622f169b6dd8f2111c4f16eb4e4ba"
+      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.6.3/bitefoundry-obsidian-0.6.3-aarch64-apple-darwin.tar.gz"
+      sha256 "b2ed29cbee3e8e96763ee8a01537f3c7afa06c511c7de540436e5cca80aaea86"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.6.2/bitefoundry-obsidian-0.6.2-x86_64-apple-darwin.tar.gz"
-      sha256 "5a8597b027a1f9de3bfeb9a6b2c7acb08183cb9a25406238134ad622ab1168bb"
+      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.6.3/bitefoundry-obsidian-0.6.3-x86_64-apple-darwin.tar.gz"
+      sha256 "71c07899ea38f468b468c42dca4579bb54abc585b24de7632aea8cdb638d4708"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.6.2/bitefoundry-obsidian-0.6.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "01ba0fdc5c4f8fe8189067687cb018259d6960ad9e0fd686a691238cfdf8f17f"
+      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.6.3/bitefoundry-obsidian-0.6.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c8a16cb877b99ccc11d47913986341e761c11efd524c5a4818f6f378ec5335cc"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.6.2/bitefoundry-obsidian-0.6.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fcbae2a3e3a7f69adaaec76a20ce1c9e4e70d10e7b3712c52c719adab8bb1197"
+      url "https://github.com/BiteFoundry/obsidian/releases/download/v0.6.3/bitefoundry-obsidian-0.6.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e4fc69b72b41695679615f09071159344f6f2b271e041849447ed9930079824c"
     end
   end
 
