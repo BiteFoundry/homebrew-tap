@@ -1,28 +1,28 @@
 class Atlassian < Formula
   desc "Unified Atlassian Jira & Confluence terminal client & AI agent toolkit (TUI, CLI, HTTP, 37 MCP tools)"
   homepage "https://bitefoundry.dev/atlassian"
-  version "0.10.4"
+  version "0.10.8"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.4/atlassian-0.10.4-aarch64-apple-darwin.tar.gz"
-      sha256 "764405893559f5ee2afe0c0412575ca6da3418a9f1661889e36e5fd436d7ff13"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.8/atlassian-0.10.8-aarch64-apple-darwin.tar.gz"
+      sha256 "4177ea8116833c140e5e84756f29affd20155fe9e0b078f46bdb792dbdb04c0e"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.4/atlassian-0.10.4-x86_64-apple-darwin.tar.gz"
-      sha256 "a15975334ffd5151b557e0cdbffb17453e6f5d7756130eacae4f88a65afedda5"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.8/atlassian-0.10.8-x86_64-apple-darwin.tar.gz"
+      sha256 "48b9374b6c5a20c4d8706a95454700b39ee5d524289d394e35137dbc76b0d96b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.4/atlassian-0.10.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e7879003373c0c011ec1d86bffc82aa6e4517fb253d4c6cf05d8697a731d8c10"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.8/atlassian-0.10.8-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "95eb8af6e3ccbce83429282f075072ba366930b7c1fc33be6bdaf1e3324fa397"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.4/atlassian-0.10.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6c62fb7ec4eb33fc1b25acf41a1e4a02ec2d65ecd2185739ea6096716dbd61aa"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.10.8/atlassian-0.10.8-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2863cf7e2cdc9df6a0182f98769455fd706e681409105a01eaab445684cee81c"
     end
   end
 
