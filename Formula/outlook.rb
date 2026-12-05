@@ -1,5 +1,5 @@
 class Outlook < Formula
-  desc "Microsoft Outlook terminal client & AI agent toolkit — Mail, Calendar, Tasks & Contacts (TUI, CLI, HTTP, 24 MCP tools)"
+  desc "Microsoft Outlook terminal client & AI agent toolkit — Mail, Calendar, Tasks & Contacts (TUI, CLI, HTTP, 26 MCP tools)"
   homepage "https://bitefoundry.dev/outlook"
   version "0.8.0"
   license "MIT"

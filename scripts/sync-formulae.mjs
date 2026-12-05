@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Syncs all 8 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
+ * Syncs all 10 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
  * Uses only public GitHub Release endpoints — zero cross-repo PATs needed!
  */
 
@@ -24,7 +24,7 @@ const APPS = [
     id: "outlook",
     className: "Outlook",
     binPrefix: "outlook",
-    desc: "Microsoft Outlook terminal client & AI agent toolkit — Mail, Calendar, Tasks & Contacts (TUI, CLI, HTTP, 24 MCP tools)",
+    desc: "Microsoft Outlook terminal client & AI agent toolkit — Mail, Calendar, Tasks & Contacts (TUI, CLI, HTTP, 26 MCP tools)",
     installBlock: `    bin.install "outlook"`,
     testBin: "outlook",
   },
@@ -56,7 +56,7 @@ const APPS = [
     id: "notion",
     className: "Notion",
     binPrefix: "notion",
-    desc: "Notion terminal client & AI agent toolkit — Pages, Block-Live WYSIWYG, Databases & 20 MCP tools",
+    desc: "Notion terminal client & AI agent toolkit — Pages, Block-Live WYSIWYG, Databases & 22 MCP tools",
     installBlock: `    bin.install "notion"`,
     testBin: "notion",
   },
@@ -64,7 +64,7 @@ const APPS = [
     id: "obsidian",
     className: "Obsidian",
     binPrefix: "bitefoundry-obsidian",
-    desc: "Obsidian-native terminal workspace, Braille knowledge graph & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)",
+    desc: "Obsidian-native terminal workspace, Braille knowledge graph & AI agent toolkit (TUI, CLI, HTTP, 21 MCP tools)",
     installBlock: `    bin.install "bitefoundry-obsidian"`,
     testBin: "bitefoundry-obsidian",
   },
@@ -73,9 +73,25 @@ const APPS = [
     repo: "google",
     className: "Gdocs",
     binPrefix: "gdocs",
-    desc: "Fast Google Docs & Drive terminal client & AI agent toolkit (TUI, CLI, HTTP, 10 MCP tools)",
+    desc: "Fast Google Docs & Drive terminal client & AI agent toolkit (TUI, CLI, HTTP, 11 MCP tools)",
     installBlock: `    bin.install "gdocs"`,
     testBin: "gdocs",
+  },
+  {
+    id: "linear",
+    className: "Linear",
+    binPrefix: "linear",
+    desc: "Fast, local-first Linear terminal client & AI agent toolkit (TUI, CLI, HTTP, 61 MCP tools)",
+    installBlock: `    bin.install "linear"`,
+    testBin: "linear",
+  },
+  {
+    id: "workstack",
+    className: "Workstack",
+    binPrefix: "bitefoundry-workstack",
+    desc: "Personal work app multiplexer — Focus, Board, Unified Plugin Inbox, Review, OKRs & 21 MCP tools",
+    installBlock: `    bin.install "bitefoundry-workstack"`,
+    testBin: "bitefoundry-workstack",
   },
 ];
 

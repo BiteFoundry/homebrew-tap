@@ -1,5 +1,5 @@
 class Obsidian < Formula
-  desc "Obsidian-native terminal workspace, Braille knowledge graph & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
+  desc "Obsidian-native terminal workspace, Braille knowledge graph & AI agent toolkit (TUI, CLI, HTTP, 21 MCP tools)"
   homepage "https://bitefoundry.dev/obsidian"
   version "0.8.0"
   license "MIT"
