@@ -1,5 +1,5 @@
 class Gdocs < Formula
-  desc "Fast Google Docs & Drive terminal client & AI agent toolkit (TUI, CLI, HTTP, 10 MCP tools)"
+  desc "Fast Google Docs & Drive terminal client & AI agent toolkit (TUI, CLI, HTTP, 11 MCP tools)"
   homepage "https://bitefoundry.dev/gdocs"
   version "0.4.0"
   license "MIT"

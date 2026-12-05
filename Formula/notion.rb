@@ -1,5 +1,5 @@
 class Notion < Formula
-  desc "Notion terminal client & AI agent toolkit — Pages, Block-Live WYSIWYG, Databases & 20 MCP tools"
+  desc "Notion terminal client & AI agent toolkit — Pages, Block-Live WYSIWYG, Databases & 22 MCP tools"
   homepage "https://bitefoundry.dev/notion"
   version "0.8.0"
   license "MIT"
