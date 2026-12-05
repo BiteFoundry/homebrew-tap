@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.7.2"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.7.2/sharepoint-0.7.2-aarch64-apple-darwin.tar.gz"
-      sha256 "8becf58267c72c462d5d7d7093d5ba9adfebc8683ee70260605aa5047c5fdde0"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.0/sharepoint-0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "47171570b1da58a9573d41e7d93d6fa54ba8019fb9750d868e2d875751f5b958"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.7.2/sharepoint-0.7.2-x86_64-apple-darwin.tar.gz"
-      sha256 "d159f31901619895767ed6178c7bcae0436614d247e2b048a1fed42f9bfa45b0"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.0/sharepoint-0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "69a50979ab4595eefbad8efa3d7ab94b6fc5590c6a00ce401cee7973ee0c98bf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.7.2/sharepoint-0.7.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "69e5818784b968974add2c206f366760d92119f415c78b16d56200f68e0caf33"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.0/sharepoint-0.8.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "24cc32fe8afd8ddc4de7b2d171e07ecd9c06649e67efeb6c4518aa68a10db046"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.7.2/sharepoint-0.7.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4a459025454ab367b4fa1ebdcfe447ec0448257e8faa9e98aae47c635546e1e3"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.0/sharepoint-0.8.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f4a51d7c936c577ce2f9528c2d5edaf51bba0bd1af40834841c579f66784125f"
     end
   end
 
