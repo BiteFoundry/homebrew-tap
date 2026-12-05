@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.6.8"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.8/sharepoint-0.6.8-aarch64-apple-darwin.tar.gz"
-      sha256 "e8e05fab173dae8d950b151262e7ca53729b51897d6d002cd2da76245df6c227"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.7.0/sharepoint-0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a1c6c30477e72c38782192102c12e199170536f37836de470058bf61a9f6a3b5"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.8/sharepoint-0.6.8-x86_64-apple-darwin.tar.gz"
-      sha256 "c5bebeb6e7e743d27e0fe7d5032a2119d776d0a67747e49c9bbc0dda5ef41eab"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.7.0/sharepoint-0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "de4fdf7c2b48ebe2d294d5c15f4c10e6ea8187c05a67400ee2eaeccdce7eb78d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.8/sharepoint-0.6.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "488065c28a216797a43f4097422850eea2db6c0db7e918b018a30fbd585fe46d"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.7.0/sharepoint-0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7fe5bff4704e105757a25938e5228a82a611656249def3a8c0432cd7580f0fc7"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.6.8/sharepoint-0.6.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9a9faacea49b946550cd738bdfbd283c398dbee007e9922ad2ce0fc5dd17a9c4"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.7.0/sharepoint-0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e804d5a1dd49189c77f073fb9d782a4c6cbeee96a12e0eaf68677a4cb3a0f663"
     end
   end
 
