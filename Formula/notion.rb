@@ -1,28 +1,28 @@
 class Notion < Formula
   desc "Notion terminal client & AI agent toolkit — Pages, Block-Live WYSIWYG, Databases & 20 MCP tools"
   homepage "https://bitefoundry.dev/notion"
-  version "0.6.8"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/notion/releases/download/v0.6.8/notion-0.6.8-aarch64-apple-darwin.tar.gz"
-      sha256 "8851accf5a3bcb4cd44e09913ec62c9654dcb91f4a91e750e2cfc5ea0e3a1489"
+      url "https://github.com/BiteFoundry/notion/releases/download/v0.7.0/notion-0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c4b0b744878d62c4d5eb1430862daadf4d8a7dde6a5b2a425fd0c158b0e888e3"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/notion/releases/download/v0.6.8/notion-0.6.8-x86_64-apple-darwin.tar.gz"
-      sha256 "69be72b1e3c3ab0e2ddf2d9bc0d02d98fa1a87e184394109d893226dd944a1a2"
+      url "https://github.com/BiteFoundry/notion/releases/download/v0.7.0/notion-0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b80f4c1c9aa0dadc9c599ad446f5157e198b534ce3748f72c5996b4ddfcf7bf8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/notion/releases/download/v0.6.8/notion-0.6.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d7d8288de0981dfa2ca177f94502bbff694625a5a8d2bf1c3398552b606e29d6"
+      url "https://github.com/BiteFoundry/notion/releases/download/v0.7.0/notion-0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f1e6f071781ebe093e64391416770cbd8de1f95de20afc1eca8b78ef45e5be72"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/notion/releases/download/v0.6.8/notion-0.6.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "18ea5a11c5835212553f79eba108544bf42153d5f66cd4060abbad5a6414d2de"
+      url "https://github.com/BiteFoundry/notion/releases/download/v0.7.0/notion-0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "03726e358ad9f446844b2ad04ba69a6fa9eb99b9beddc22d4422f19a25a32d23"
     end
   end
 
