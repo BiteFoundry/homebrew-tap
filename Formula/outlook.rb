@@ -1,28 +1,28 @@
 class Outlook < Formula
   desc "Microsoft Outlook terminal client & AI agent toolkit — Mail, Calendar, Tasks & Contacts (TUI, CLI, HTTP, 26 MCP tools)"
   homepage "https://bitefoundry.dev/outlook"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/outlook/releases/download/v0.8.0/outlook-0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "485bbfa5e111a949c9bacda021567f263bcd46b09e78ee73915d49cbda62d477"
+      url "https://github.com/BiteFoundry/outlook/releases/download/v0.9.0/outlook-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "90ec52b48363b2a008638c7c81f963f2ac390ed949ebc1c85b9b6e5f8f59baf9"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/outlook/releases/download/v0.8.0/outlook-0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "726e2cc466a31f52ff278a4ebfb6d1c4f26ac3d96a4f7f77965133dd913b8bd4"
+      url "https://github.com/BiteFoundry/outlook/releases/download/v0.9.0/outlook-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "93ac8009e939a7ec5b4987a8edf1c9305d0b6e3f445e26e14904e25ddc3da4d3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/outlook/releases/download/v0.8.0/outlook-0.8.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5e63a2cf2e184fd5872034c9998a1da61c9b4f07d829533c09f3ba7e14c5ed9d"
+      url "https://github.com/BiteFoundry/outlook/releases/download/v0.9.0/outlook-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5f789b64d6dc7950e66f69cf8ad7a0bcee9e22621abdf1e816ed90da8cc260d3"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/outlook/releases/download/v0.8.0/outlook-0.8.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1af292b526905953562e8dfa9655c168aabd965a633d7656b5c4d4cb6b4de464"
+      url "https://github.com/BiteFoundry/outlook/releases/download/v0.9.0/outlook-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a7f5b0d154bb7ec588b88c1104d925bbe21eb69042b82af10d34f9d6a20476e5"
     end
   end
 

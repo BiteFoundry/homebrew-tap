@@ -1,28 +1,28 @@
 class Sharepoint < Formula
   desc "Unified Microsoft SharePoint & OneDrive terminal client & AI agent toolkit (TUI, CLI, HTTP, 20 MCP tools)"
   homepage "https://bitefoundry.dev/sharepoint"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.0/sharepoint-0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "47171570b1da58a9573d41e7d93d6fa54ba8019fb9750d868e2d875751f5b958"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.1/sharepoint-0.8.1-aarch64-apple-darwin.tar.gz"
+      sha256 "46f81122df64bd52e29311cf124e2417164a20382bdb80ac7e0479ed9b11d8ed"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.0/sharepoint-0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "69a50979ab4595eefbad8efa3d7ab94b6fc5590c6a00ce401cee7973ee0c98bf"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.1/sharepoint-0.8.1-x86_64-apple-darwin.tar.gz"
+      sha256 "fb2e8bddeba1c8d38ab4c0b17b0ec7ed0ab12cb7b1b910a3aa539dc4098436c6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.0/sharepoint-0.8.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "24cc32fe8afd8ddc4de7b2d171e07ecd9c06649e67efeb6c4518aa68a10db046"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.1/sharepoint-0.8.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3a69809e8ea5f5c2fa52ff41be6696886c856b42b57f9990b7f9f96836e583af"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.0/sharepoint-0.8.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f4a51d7c936c577ce2f9528c2d5edaf51bba0bd1af40834841c579f66784125f"
+      url "https://github.com/BiteFoundry/sharepoint/releases/download/v0.8.1/sharepoint-0.8.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "dc21f77481cdfe6b5d5012f8a60fee46ffb84462a98488b3c8921ef28240cadc"
     end
   end
 
