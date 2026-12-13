@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Syncs all 10 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
+ * Syncs all 12 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
  * Uses only public GitHub Release endpoints — zero cross-repo PATs needed!
  */
 
@@ -92,6 +92,22 @@ const APPS = [
     desc: "Personal work app multiplexer — Focus, Board, Unified Plugin Inbox, Review, OKRs & 21 MCP tools",
     installBlock: `    bin.install "bitefoundry-workstack"`,
     testBin: "bitefoundry-workstack",
+  },
+  {
+    id: "xlsx",
+    className: "Xlsx",
+    binPrefix: "xlsx",
+    desc: "Local-first OOXML (.xlsx/.xlsm) terminal spreadsheet workspace with IronCalc engine (TUI, CLI, HTTP, 4 MCP tools)",
+    installBlock: `    bin.install "xlsx"`,
+    testBin: "xlsx",
+  },
+  {
+    id: "docx",
+    className: "Docx",
+    binPrefix: "docx",
+    desc: "Local-first OOXML (.docx/.docm) WYSIWYG pixel-canvas document editor & AI toolkit (TUI, CLI, HTTP, 58 MCP tools)",
+    installBlock: `    bin.install "docx"`,
+    testBin: "docx",
   },
 ];
 
