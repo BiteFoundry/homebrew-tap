@@ -1,28 +1,28 @@
 class Docx < Formula
   desc "Local-first OOXML (.docx/.docm) WYSIWYG pixel-canvas document editor & AI toolkit (TUI, CLI, HTTP, 58 MCP tools)"
   homepage "https://bitefoundry.dev/docx"
-  version "0.15.0"
+  version "0.16.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/docx/releases/download/v0.15.0/docx-0.15.0-aarch64-apple-darwin.tar.gz"
-      sha256 "482c82a85c00f28c7dfcc407b9a7488099e612ad96b3df2dce5ea24fd94ea036"
+      url "https://github.com/BiteFoundry/docx/releases/download/v0.16.1/docx-0.16.1-aarch64-apple-darwin.tar.gz"
+      sha256 "093bbc147f9afb1f800ef48c649665268af643558b8cf9e437b55914af9fe715"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/docx/releases/download/v0.15.0/docx-0.15.0-x86_64-apple-darwin.tar.gz"
-      sha256 "20c5d2e890dd2e6b3a72cf574bee490281567969a4fa5aaf413f9047fe57e123"
+      url "https://github.com/BiteFoundry/docx/releases/download/v0.16.1/docx-0.16.1-x86_64-apple-darwin.tar.gz"
+      sha256 "bc5edb1f45347230deb1e89e2156bba0f4bc804461fd8dd098eeca6d91a42f5d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/docx/releases/download/v0.15.0/docx-0.15.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3ad5588c8caaff7b31d835835ea36d3708488cd17f197ec82550ed489fd30e1d"
+      url "https://github.com/BiteFoundry/docx/releases/download/v0.16.1/docx-0.16.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "20dc2956a14625674a6d4699c92c2c57145e0ba1098077d49305efb4380a1a0a"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/docx/releases/download/v0.15.0/docx-0.15.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bf53a584d910e4a6ea799513cc33db3903f8dc77dcdc12fb78b84dfa5f36e09a"
+      url "https://github.com/BiteFoundry/docx/releases/download/v0.16.1/docx-0.16.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "61a5bb6e0f1e85d7f269b7a681e7b246c8bde4cfce3405e1626729eaa2db7ee3"
     end
   end
 
