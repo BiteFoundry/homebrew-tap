@@ -1,28 +1,28 @@
 class Xlsx < Formula
   desc "Local-first OOXML (.xlsx/.xlsm) terminal spreadsheet workspace with IronCalc engine (TUI, CLI, HTTP, 4 MCP tools)"
   homepage "https://bitefoundry.dev/xlsx"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/xlsx/releases/download/v0.1.1/xlsx-0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "ddc4fe5ab4bdca69d380ae0ec99cabd285a626bdc54fd3ccebe661539d03e1b8"
+      url "https://github.com/BiteFoundry/xlsx/releases/download/v0.2.0/xlsx-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "46bd545d6bfa2861c941dbbc5bab897c89e5f610a445f59a151f2e3d0073ec5b"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/xlsx/releases/download/v0.1.1/xlsx-0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "0835fc633f51312fc5d9c620693576710c4002e1ed90434a028120838b5fae75"
+      url "https://github.com/BiteFoundry/xlsx/releases/download/v0.2.0/xlsx-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "bb57b52de5d0c7ab5e1bbdb69d13113bcd0fad961ac72448df9dc9cf1dd3ee7f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/xlsx/releases/download/v0.1.1/xlsx-0.1.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "be00cb5a13e4657f4024fe0b84f8417cf5236faf07103b863af5eb02ed422738"
+      url "https://github.com/BiteFoundry/xlsx/releases/download/v0.2.0/xlsx-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "32386384e653d3c00c4781e21d229e7efd017ecea01c0b60f9c2c50e3e1f42e4"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/xlsx/releases/download/v0.1.1/xlsx-0.1.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "41598c525b478af83cfd27ab3d042f5d73056ecdade2eacb8158d43f77724aab"
+      url "https://github.com/BiteFoundry/xlsx/releases/download/v0.2.0/xlsx-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f99924cb4b2268217e9e117d0a8de63af318967cc725ce011285818db636b480"
     end
   end
 
