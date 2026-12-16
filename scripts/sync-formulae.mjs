@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Syncs all 12 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
+ * Syncs all 13 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
  * Uses only public GitHub Release endpoints — zero cross-repo PATs needed!
  */
 
@@ -97,7 +97,7 @@ const APPS = [
     id: "xlsx",
     className: "Xlsx",
     binPrefix: "xlsx",
-    desc: "Local-first OOXML (.xlsx/.xlsm) terminal spreadsheet workspace with IronCalc engine (TUI, CLI, HTTP, 4 MCP tools)",
+    desc: "Local-first OOXML (.xlsx/.xlsm) terminal spreadsheet workspace with IronCalc engine (TUI, CLI, HTTP, 43 MCP tools)",
     installBlock: `    bin.install "xlsx"`,
     testBin: "xlsx",
   },
@@ -108,6 +108,14 @@ const APPS = [
     desc: "Local-first OOXML (.docx/.docm) WYSIWYG pixel-canvas document editor & AI toolkit (TUI, CLI, HTTP, 58 MCP tools)",
     installBlock: `    bin.install "docx"`,
     testBin: "docx",
+  },
+  {
+    id: "pptx",
+    className: "Pptx",
+    binPrefix: "pptx",
+    desc: "Local-first OOXML (.pptx/.pptm) terminal slide studio & AI toolkit (TUI, CLI, HTTP, 37 MCP tools)",
+    installBlock: `    bin.install "pptx"`,
+    testBin: "pptx",
   },
 ];
 
