@@ -1,28 +1,28 @@
 class Atlassian < Formula
   desc "Unified Atlassian Jira & Confluence terminal client & AI agent toolkit (TUI, CLI, HTTP, 37 MCP tools)"
   homepage "https://bitefoundry.dev/atlassian"
-  version "0.12.1"
+  version "0.12.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.1/atlassian-0.12.1-aarch64-apple-darwin.tar.gz"
-      sha256 "5a5cd8b1cf599c167122d3282a17e1e733862d6a1226884c5a8d9570fa758bf7"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.2/atlassian-0.12.2-aarch64-apple-darwin.tar.gz"
+      sha256 "f96ed69521868d190fa1925b49b34e18b226a603d69af1d99928cb897e2c86aa"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.1/atlassian-0.12.1-x86_64-apple-darwin.tar.gz"
-      sha256 "e40bd08efe84411a5d57783d227f6ee1c95f8ffe966269a085232f88b05ea068"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.2/atlassian-0.12.2-x86_64-apple-darwin.tar.gz"
+      sha256 "d5df8214739371456bea7f736b69ae9010ff3b19eae1132a91d3f8bc4ece5dd0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.1/atlassian-0.12.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8459f9bb3364e52b99de1cc4ead9e3aec313f4323717e6dccfcfb13cbce4ed22"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.2/atlassian-0.12.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "29b9576fe6c55e27be88701c089d769967f6ccfb8a6c3f2613b58ff4abeb5e7d"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.1/atlassian-0.12.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bde368947ad6351f97f8e4b34038a8912af23c41ffcedefe8e742b4f03f28f66"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.2/atlassian-0.12.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "712bde75245c905adc0121a031427842a1c2339e4cab51159f3e1151125aa6b9"
     end
   end
 

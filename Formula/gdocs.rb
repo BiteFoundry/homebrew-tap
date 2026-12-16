@@ -1,28 +1,28 @@
 class Gdocs < Formula
   desc "Fast Google Docs & Drive terminal client & AI agent toolkit (TUI, CLI, HTTP, 11 MCP tools)"
   homepage "https://bitefoundry.dev/gdocs"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/google/releases/download/v0.4.1/gdocs-0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d167a644984ef3b91f548d82cc6a6516bb8eab25ebabd944e829f8b303116a6f"
+      url "https://github.com/BiteFoundry/google/releases/download/v0.4.2/gdocs-0.4.2-aarch64-apple-darwin.tar.gz"
+      sha256 "d43da79b61d803775ada9e258e9e9c8ba4cb7502dc63a9704303830c2a33149e"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/google/releases/download/v0.4.1/gdocs-0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "347f177440c2f162f98d29b503804053e241131ebb6936540b24ad02bd7ac8c9"
+      url "https://github.com/BiteFoundry/google/releases/download/v0.4.2/gdocs-0.4.2-x86_64-apple-darwin.tar.gz"
+      sha256 "2a76c71c05ec7f4c73c809f53af49582038fc61ff94a688068c4ea8f327e23a9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/google/releases/download/v0.4.1/gdocs-0.4.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3903c402b83daaba25822248293d7e097f43e9c107633ad10586f62130944c90"
+      url "https://github.com/BiteFoundry/google/releases/download/v0.4.2/gdocs-0.4.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "aec9f62aaeddad5b1081b74eefa5f167d90fe6a849e188a0a9a53cf5164e5f8f"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/google/releases/download/v0.4.1/gdocs-0.4.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "23931077b4d9e3bab2202050f239729e69024dc8c46968bb42787ace22401c25"
+      url "https://github.com/BiteFoundry/google/releases/download/v0.4.2/gdocs-0.4.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "604d4552938b1c9a704f4f99db208de07c245afe5fa504cb1c249f1f0e1784fe"
     end
   end
 
