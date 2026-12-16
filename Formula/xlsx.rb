@@ -1,5 +1,5 @@
 class Xlsx < Formula
-  desc "Local-first OOXML (.xlsx/.xlsm) terminal spreadsheet workspace with IronCalc engine (TUI, CLI, HTTP, 4 MCP tools)"
+  desc "Local-first OOXML (.xlsx/.xlsm) terminal spreadsheet workspace with IronCalc engine (TUI, CLI, HTTP, 43 MCP tools)"
   homepage "https://bitefoundry.dev/xlsx"
   version "0.4.1"
   license "MIT"
