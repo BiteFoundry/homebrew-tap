@@ -41,8 +41,8 @@ brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/oneno
 | `gdocs` | `gdocs` | `0.4.2` | https://bitefoundry.dev/gdocs |
 | `linear` | `linear` | `0.6.3` | https://bitefoundry.dev/linear |
 | `workstack` | `bitefoundry-workstack` | `0.4.2` | https://bitefoundry.dev/workstack |
-| `xlsx` | `xlsx` | `0.4.1` | https://bitefoundry.dev/xlsx |
-| `docx` | `docx` | `0.17.1` | https://bitefoundry.dev/docx |
+| `xlsx` | `xlsx` | `0.4.2` | https://bitefoundry.dev/xlsx |
+| `docx` | `docx` | `0.17.2` | https://bitefoundry.dev/docx |
 | `pptx` | `pptx` | `0.6.1` | https://bitefoundry.dev/pptx |
 
 ## Other Install Methods
