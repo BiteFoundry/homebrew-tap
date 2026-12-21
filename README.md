@@ -45,7 +45,7 @@ brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/oneno
 | `xlsx` | `xlsx` | `0.5.0` | https://bitefoundry.dev/xlsx |
 | `docx` | `docx` | `0.18.0` | https://bitefoundry.dev/docx |
 | `pptx` | `pptx` | `0.6.1` | https://bitefoundry.dev/pptx |
-| `preview` | `preview` | `0.3.0` | https://bitefoundry.dev/preview |
+| `preview` | `preview` | `0.3.1` | https://bitefoundry.dev/preview |
 
 ## Other Install Methods
 
