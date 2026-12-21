@@ -19,12 +19,13 @@ brew install bitefoundry/tap/workstack
 brew install bitefoundry/tap/xlsx
 brew install bitefoundry/tap/docx
 brew install bitefoundry/tap/pptx
+brew install bitefoundry/tap/preview
 ```
 
-Or install all 13 apps in one command:
+Or install all 14 apps in one command:
 
 ```bash
-brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/onenote bitefoundry/tap/sharepoint bitefoundry/tap/atlassian bitefoundry/tap/notion bitefoundry/tap/obsidian bitefoundry/tap/gdocs bitefoundry/tap/linear bitefoundry/tap/workstack bitefoundry/tap/xlsx bitefoundry/tap/docx bitefoundry/tap/pptx
+brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/onenote bitefoundry/tap/sharepoint bitefoundry/tap/atlassian bitefoundry/tap/notion bitefoundry/tap/obsidian bitefoundry/tap/gdocs bitefoundry/tap/linear bitefoundry/tap/workstack bitefoundry/tap/xlsx bitefoundry/tap/docx bitefoundry/tap/pptx bitefoundry/tap/preview
 ```
 
 ## Formulae
@@ -44,6 +45,7 @@ brew install bitefoundry/tap/teams bitefoundry/tap/outlook bitefoundry/tap/oneno
 | `xlsx` | `xlsx` | `0.5.0` | https://bitefoundry.dev/xlsx |
 | `docx` | `docx` | `0.18.0` | https://bitefoundry.dev/docx |
 | `pptx` | `pptx` | `0.6.1` | https://bitefoundry.dev/pptx |
+| `preview` | `preview` | `0.3.0` | https://bitefoundry.dev/preview |
 
 ## Other Install Methods
 
