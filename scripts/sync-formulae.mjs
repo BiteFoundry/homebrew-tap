@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Syncs all 13 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
+ * Syncs all 14 BiteFoundry Homebrew Formulae from the latest official GitHub Releases + SHA256SUMS.txt.
  * Uses only public GitHub Release endpoints — zero cross-repo PATs needed!
  */
 
@@ -116,6 +116,14 @@ const APPS = [
     desc: "Local-first OOXML (.pptx/.pptm) terminal slide studio & AI toolkit (TUI, CLI, HTTP, 37 MCP tools)",
     installBlock: `    bin.install "pptx"`,
     testBin: "pptx",
+  },
+  {
+    id: "preview",
+    className: "Preview",
+    binPrefix: "preview",
+    desc: "Terminal previewer for PDF, HTML, Markdown, Office, SVG, images & code (TUI, CLI, 5 read-only stdio MCP tools)",
+    installBlock: `    bin.install "preview"`,
+    testBin: "preview",
   },
 ];
 
