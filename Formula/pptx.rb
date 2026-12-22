@@ -1,28 +1,28 @@
 class Pptx < Formula
   desc "Local-first OOXML (.pptx/.pptm) terminal slide studio & AI toolkit (TUI, CLI, HTTP, 37 MCP tools)"
   homepage "https://bitefoundry.dev/pptx"
-  version "0.6.3"
+  version "0.6.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/pptx/releases/download/v0.6.3/pptx-0.6.3-aarch64-apple-darwin.tar.gz"
-      sha256 "8c5ef5399aa3a307d444714773fa6bb4365fbaa63eac5bcb43f128bc6fc30e23"
+      url "https://github.com/BiteFoundry/pptx/releases/download/v0.6.4/pptx-0.6.4-aarch64-apple-darwin.tar.gz"
+      sha256 "57c600b2935bce98a081d5d737095f9cb88cc5242df264ee10a5aaec7488041c"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/pptx/releases/download/v0.6.3/pptx-0.6.3-x86_64-apple-darwin.tar.gz"
-      sha256 "34213465a1bfc78112ab745424beb219c53eca7d0ec4251be5ec3dd086687dab"
+      url "https://github.com/BiteFoundry/pptx/releases/download/v0.6.4/pptx-0.6.4-x86_64-apple-darwin.tar.gz"
+      sha256 "5ba50501da25c30f5f7d1ea397be35db9c7da2ef1a30875c49ba354a812a671b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/pptx/releases/download/v0.6.3/pptx-0.6.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f24a4dad64df59fc9ebd463a8ea3ea847b5eeb39bf3edb0e87f4c3f0e90e60d4"
+      url "https://github.com/BiteFoundry/pptx/releases/download/v0.6.4/pptx-0.6.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "febfa9df2760aaa74a4636b998a8ce7ce69a6d532a6493cb6deb7d4f1a4f5bed"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/pptx/releases/download/v0.6.3/pptx-0.6.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6017b13cb997cd6b79418ea5d7a732f9b78a8415141cc235f1c57c8fc8c7be39"
+      url "https://github.com/BiteFoundry/pptx/releases/download/v0.6.4/pptx-0.6.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e69717589bb30b298c017d418893d576aba3cd911657dcafffd857beeb3f2952"
     end
   end
 
