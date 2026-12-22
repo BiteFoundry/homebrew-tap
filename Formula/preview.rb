@@ -1,28 +1,28 @@
 class Preview < Formula
   desc "Terminal previewer for PDF, HTML, Markdown, Office, SVG, images & code (TUI, CLI, 5 read-only stdio MCP tools)"
   homepage "https://bitefoundry.dev/preview"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/preview/releases/download/v0.3.1/preview-0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "b818b9f074a45c289dc699173eb51e95e4d6777b02652747cc2cdc01850b7e2a"
+      url "https://github.com/BiteFoundry/preview/releases/download/v0.3.2/preview-0.3.2-aarch64-apple-darwin.tar.gz"
+      sha256 "b04edb730dba7421c0c1713c45e522a986e46d596bab698a9c4d58f509cb332c"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/preview/releases/download/v0.3.1/preview-0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "1f5db950858a22373d7ad08ab604392e1d3fe79b536e4a8f3993934c5f0e7e06"
+      url "https://github.com/BiteFoundry/preview/releases/download/v0.3.2/preview-0.3.2-x86_64-apple-darwin.tar.gz"
+      sha256 "9c019c63af52c20ebd19aa1a3bc9fbd0abd0a5cceb8a51da9eb4311d48fd8c78"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/preview/releases/download/v0.3.1/preview-0.3.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "263fc5110880de6a6aeca0708ca23d0128fa886f2435fbd73aa1e7bbb4b4a6cd"
+      url "https://github.com/BiteFoundry/preview/releases/download/v0.3.2/preview-0.3.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b416c348462bffec7b9840f9918abe4f85bb72f3231f33c93b08520ac06dc848"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/preview/releases/download/v0.3.1/preview-0.3.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fb73ac7249bb7404d548f809561fa6de5b2eb65c87a3a0d13da8d43bfa95108a"
+      url "https://github.com/BiteFoundry/preview/releases/download/v0.3.2/preview-0.3.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "14e19c0738c909d75c294da5a7a23f464026f76594d88ae36b6a6ce8172dccb5"
     end
   end
 

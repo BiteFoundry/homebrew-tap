@@ -1,28 +1,28 @@
 class Atlassian < Formula
   desc "Unified Atlassian Jira & Confluence terminal client & AI agent toolkit (TUI, CLI, HTTP, 37 MCP tools)"
   homepage "https://bitefoundry.dev/atlassian"
-  version "0.12.2"
+  version "0.12.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.2/atlassian-0.12.2-aarch64-apple-darwin.tar.gz"
-      sha256 "f96ed69521868d190fa1925b49b34e18b226a603d69af1d99928cb897e2c86aa"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.3/atlassian-0.12.3-aarch64-apple-darwin.tar.gz"
+      sha256 "04a122d543590fed93be3a88edc24efeac690abd45c726d0f29e031826a68de7"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.2/atlassian-0.12.2-x86_64-apple-darwin.tar.gz"
-      sha256 "d5df8214739371456bea7f736b69ae9010ff3b19eae1132a91d3f8bc4ece5dd0"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.3/atlassian-0.12.3-x86_64-apple-darwin.tar.gz"
+      sha256 "8787c119dd629b3f1e7aa799ad2c244c3e64bbe4aee5042b4a6b1b942508e3b6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.2/atlassian-0.12.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "29b9576fe6c55e27be88701c089d769967f6ccfb8a6c3f2613b58ff4abeb5e7d"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.3/atlassian-0.12.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c7e2ca734e98ec7eb5e78f710b9ba7af97abbf0770c3c46ee4b1feca14428f5b"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.2/atlassian-0.12.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "712bde75245c905adc0121a031427842a1c2339e4cab51159f3e1151125aa6b9"
+      url "https://github.com/BiteFoundry/atlassian/releases/download/v0.12.3/atlassian-0.12.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5dc02ba9134d0014b1441b20ad6fd402beed751f0fa09b565f9086c0bf5548c6"
     end
   end
 
