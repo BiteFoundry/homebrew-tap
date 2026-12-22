@@ -1,28 +1,28 @@
 class Workstack < Formula
   desc "Personal work app multiplexer — Focus, Board, Unified Plugin Inbox, Review, OKRs & 21 MCP tools"
   homepage "https://bitefoundry.dev/workstack"
-  version "0.4.3"
+  version "0.4.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/BiteFoundry/workstack/releases/download/v0.4.3/bitefoundry-workstack-0.4.3-aarch64-apple-darwin.tar.gz"
-      sha256 "96e086526736d241f5529e7881ffc3b8943c87fbf69124f8bb033aeede62aaf7"
+      url "https://github.com/BiteFoundry/workstack/releases/download/v0.4.4/bitefoundry-workstack-0.4.4-aarch64-apple-darwin.tar.gz"
+      sha256 "3a820025a81e86b3fc9baafa4e805cfb2005159a45a1e9a744c286c8302c3bb9"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/workstack/releases/download/v0.4.3/bitefoundry-workstack-0.4.3-x86_64-apple-darwin.tar.gz"
-      sha256 "2c826dbf40aa987f8a419f2f773140d52896a95fa640a25a19877d1b7364a7ac"
+      url "https://github.com/BiteFoundry/workstack/releases/download/v0.4.4/bitefoundry-workstack-0.4.4-x86_64-apple-darwin.tar.gz"
+      sha256 "f6a2eddf6238a371356b7839d43d7c738543a7deff9f92b296dbc690184cccda"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BiteFoundry/workstack/releases/download/v0.4.3/bitefoundry-workstack-0.4.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "221986677c1d975c10e80e8795509f538955879393a6bc18734dd3c45e92fcd9"
+      url "https://github.com/BiteFoundry/workstack/releases/download/v0.4.4/bitefoundry-workstack-0.4.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c72f49b9c4cffe59c799636d4e29d7d0cc65fd09f093730fa87437a3f745d5d4"
     end
     on_intel do
-      url "https://github.com/BiteFoundry/workstack/releases/download/v0.4.3/bitefoundry-workstack-0.4.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "25b633d96e7a84a151d591d9281360404edd22212051bb5a307467969a32126a"
+      url "https://github.com/BiteFoundry/workstack/releases/download/v0.4.4/bitefoundry-workstack-0.4.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f59abc4ba1691a71167d727e11ce7258110047ec659286d246f0d0422a452631"
     end
   end
 
